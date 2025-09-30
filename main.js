@@ -5,7 +5,7 @@ let computerScore = 0;
 let gamesPlayed = 0;
 let humanChoice;
 let computerChoice;
-let actualTurn = 0; 
+let actualTurn = 0;
 
 alert('TO SEE THE RESULTS OF EACH TURN AT THE END OF THE GAME AS WELL AS THE FINAL RESULTS PLEASE OPEN THE CONSOLE');
 alert("Game functioning: 1- This game will be played in 5 turns. / 2- To play, simply put your choice in the text box, computer will make its choice by itself. / 3- After each turn the game will automatically move to the next round. / 4- To play the game again please refresh the page")
