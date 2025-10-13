@@ -1,6 +1,0 @@
-1-en el score vamos a hacer que cuando se anuncie el ganador se borre todo el innerhtml 
-y quede solo anunciado el ganador y un boton que digan jugar de nuevo y ya veremos 
-como vamos a programar ese boton (lo haremos con location.reload())
-2-En actual winner vamos a poner primero la eleccion de la computadora y despues quien
-gano el turno , si la computadora gano el texto sera rojo y si gano el jugador el texto
-sera verde
