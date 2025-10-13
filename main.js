@@ -107,6 +107,7 @@ function anounceWinner() {
         let divWinnerAnnouncement = document.createElement('div');
         divWinnerAnnouncement.style.marginBottom = '10px';
         divWinnerAnnouncement.style.fontSize = '20px';
+        divWinnerAnnouncement.style.color = 'red';
         divWinnerAnnouncement.textContent = `Computer won ${computerScore} to ${humanScore}`
         scoreDisplay.appendChild(divWinnerAnnouncement);
         let buttonRestart = document.createElement('button');
@@ -120,6 +121,7 @@ function anounceWinner() {
         let divWinnerAnnouncement = document.createElement('div');
         divWinnerAnnouncement.style.marginBottom = '10px';
         divWinnerAnnouncement.style.fontSize = '20px';
+        divWinnerAnnouncement.style.color = 'green';
         divWinnerAnnouncement.textContent = `You won ${humanScore} to ${computerScore}`
         scoreDisplay.appendChild(divWinnerAnnouncement);
         let buttonRestart = document.createElement('button');
