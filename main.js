@@ -44,7 +44,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'black';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: it'a a draw`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: it's a draw.`;
         actualTurn++
     } else if (humanChoice === 1 && computerChoice === 2) {
         computerScore++;
@@ -52,7 +52,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'red';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you lose`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you lose.`;
         actualTurn++
     } else if (humanChoice === 1 && computerChoice === 3) {
         humanScore++;
@@ -60,7 +60,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'green';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you won`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you won.`;
         actualTurn++
     } else if (computerChoice === 1 && humanChoice === 2) {
         humanScore++;
@@ -68,7 +68,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'green';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you won`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you won.`;
         actualTurn++
     } else if (computerChoice === 1 && humanChoice === 3) {
         computerScore++;
@@ -76,7 +76,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'red';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you lose`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you lose.`;
         actualTurn++
     } else if (humanChoice === 2 && computerChoice === 3) {
         computerScore++;
@@ -84,7 +84,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'red';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you lose`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you lose.`;
         actualTurn++
     } else if (computerChoice === 2 && humanChoice === 3) {
         humanScore++;
@@ -92,7 +92,7 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
         displayComputerScore.textContent = computerScore;
         displayActualTurn.textContent = actualTurn;
         displayActualWinner.style.color = 'green';
-        displayActualWinner.textContent = `Computer chose ${computerChoiceInText}: you won`;
+        displayActualWinner.textContent = `Computer chose ${computerChoiceInText.toLowerCase()}: you won.`;
         actualTurn++
     }
 }
