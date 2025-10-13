@@ -1,3 +1,5 @@
+/*-------------------------------variables-----------------------------------------*/
+
 let humanScore = 0;
 let computerScore = 0;
 let actualTurn = 1;
@@ -9,7 +11,9 @@ let displayActualTurn = document.querySelector('#displayActualTurn');
 let displayHumanScore = document.querySelector('#displayHumanScore');
 let displayComputerScore = document.querySelector('#displayComputerScore');
 let scoreDisplay = document.querySelector('#scoreDisplay');
+let choiceContainer = document.querySelector('#choiceContainer');
 
+/*--------------------------------------functions------------------------------------*/
 
 function captureComputerChoice() {
     let computerChoiceCapturing = Math.floor((Math.random() * 3) + 1);
@@ -97,116 +101,53 @@ function compareChoices(computerChoiceInText, computerChoice, humanChoice) {
     }
 }
 
-/*-------------------------------------------------------------------------------------------------*/
-
-rockButton.addEventListener('click', function (e) {
-
-    if (actualTurn < 5) {
-        let computerChoice = captureComputerChoice();
-        let humanChoice = captureHumanChoice(e);
-        let computerChoiceInText = convertComputerChoiceToText(computerChoice);
-        compareChoices(computerChoiceInText, computerChoice, humanChoice);
-    } else {
-        scoreDisplay.innerHTML = '';
-        if (computerScore > humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `Computer won ${computerScore} to ${humanScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore < humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `You won ${humanScore} to ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore === humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `It'a a draw, your socre: ${humanScore} computer score: ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        }
+function anounceWinner() {
+    scoreDisplay.innerHTML = '';
+    if (computerScore > humanScore) {
+        let divWinnerAnnouncement = document.createElement('div');
+        divWinnerAnnouncement.style.marginBottom = '10px';
+        divWinnerAnnouncement.style.fontSize = '20px';
+        divWinnerAnnouncement.textContent = `Computer won ${computerScore} to ${humanScore}`
+        scoreDisplay.appendChild(divWinnerAnnouncement);
+        let buttonRestart = document.createElement('button');
+        buttonRestart.setAttribute('type', 'button');
+        buttonRestart.textContent = 'Restart game';
+        scoreDisplay.appendChild(buttonRestart);
+        buttonRestart.addEventListener('click', function () {
+            location.reload();
+        })
+    } else if (computerScore < humanScore) {
+        let divWinnerAnnouncement = document.createElement('div');
+        divWinnerAnnouncement.style.marginBottom = '10px';
+        divWinnerAnnouncement.style.fontSize = '20px';
+        divWinnerAnnouncement.textContent = `You won ${humanScore} to ${computerScore}`
+        scoreDisplay.appendChild(divWinnerAnnouncement);
+        let buttonRestart = document.createElement('button');
+        buttonRestart.setAttribute('type', 'button');
+        buttonRestart.textContent = 'Restart game';
+        scoreDisplay.appendChild(buttonRestart);
+        buttonRestart.addEventListener('click', function () {
+            location.reload();
+        })
+    } else if (computerScore === humanScore) {
+        let divWinnerAnnouncement = document.createElement('div');
+        divWinnerAnnouncement.style.marginBottom = '10px';
+        divWinnerAnnouncement.style.fontSize = '20px';
+        divWinnerAnnouncement.textContent = `It'a a draw, your socre: ${humanScore} computer score: ${computerScore}`
+        scoreDisplay.appendChild(divWinnerAnnouncement);
+        let buttonRestart = document.createElement('button');
+        buttonRestart.setAttribute('type', 'button');
+        buttonRestart.textContent = 'Restart game';
+        scoreDisplay.appendChild(buttonRestart);
+        buttonRestart.addEventListener('click', function () {
+            location.reload();
+        })
     }
+}
 
-})
+/*-------------------------------- event listeners----------------------------------------------------*/
 
-
-paperButton.addEventListener('click', function (e) {
-
-    if (actualTurn < 5) {
-        let computerChoice = captureComputerChoice();
-        let humanChoice = captureHumanChoice(e);
-        let computerChoiceInText = convertComputerChoiceToText(computerChoice);
-        compareChoices(computerChoiceInText, computerChoice, humanChoice);
-    } else {
-        scoreDisplay.innerHTML = '';
-        if (computerScore > humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `Computer won ${computerScore} to ${humanScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore < humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `You won ${humanScore} to ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore === humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `It'a a draw, your socre: ${humanScore} computer score: ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        }
-    }
-
-})
-
-scissorsButton.addEventListener('click', function (e) {
+choiceContainer.addEventListener('click', function (e) {
 
     if (actualTurn < 5) {
         let computerChoice = captureComputerChoice();
@@ -214,47 +155,7 @@ scissorsButton.addEventListener('click', function (e) {
         let computerChoiceInText = convertComputerChoiceToText(computerChoice);
         compareChoices(computerChoiceInText, computerChoice, humanChoice);
     } else {
-        scoreDisplay.innerHTML = '';
-        if (computerScore > humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `Computer won ${computerScore} to ${humanScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore < humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `You won ${humanScore} to ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        } else if (computerScore === humanScore) {
-            let divWinnerAnnouncement = document.createElement('div');
-            divWinnerAnnouncement.style.marginBottom = '10px';
-            divWinnerAnnouncement.style.fontSize = '20px';
-            divWinnerAnnouncement.textContent = `It'a a draw, your socre: ${humanScore} computer score: ${computerScore}`
-            scoreDisplay.appendChild(divWinnerAnnouncement);
-            let buttonRestart = document.createElement('button');
-            buttonRestart.setAttribute('type', 'button');
-            buttonRestart.textContent = 'Restart game';
-            scoreDisplay.appendChild(buttonRestart);
-            buttonRestart.addEventListener('click', function () {
-                location.reload();
-            })
-        }
+        anounceWinner();
     }
 
 })
