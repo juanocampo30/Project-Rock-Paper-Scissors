@@ -1,12 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" type="text/css">
     <script src="main.js"></script>
     <title>Rock Paper Scissors</title>
 </head>
+
 <body>
-    
+
+    <div id="functioning">
+        Game functioning:<br><br>
+        1- This game will be played in 5 turns.<br>
+        2- To play, simply click on the button of your choice.<br>
+        3- After each turn, the game will automatically move to the next round.<br>
+    </div>
+
+    <div id="gameContainer">
+
+        <span id="makeAChoiceSpan">Make a choice</span>
+
+        <div id="choiceContainer">
+
+            <button type="button" id="rockButton">Rock</button>
+            <button type="button" id="paperButton">Paper</button>
+            <button type="button" id="scissorsButton">Scissors</button>
+
+        </div>
+
+    </div>
+
+    <div id="scoreDisplay">
+
+        <div id="displayActualWinner"></div>
+        <div id="actualTurn">Actual turn: <span id="displayActualTurn"></span></div>
+        <div id="humanScore">Your score is: <span id="displayHumanScore"></span></div>
+        <div id="computerScore">Computer score is: <span id="displayComputerScore"></span></div>
+
+    </div>
+
 </body>
+
 </html>

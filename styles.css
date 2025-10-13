@@ -1,0 +1,76 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*--------------------------------------------------------*/
+
+#functioning {
+    width: 500px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: bisque;
+    border: 2px solid;
+    border-color: black;
+}
+
+/*----------------------------------------------------*/
+#gameContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+#makeAChoiceSpan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+    font-size: 70px;
+}
+
+#choiceContainer {
+    display: flex;
+    height: 50%;
+    width: 100%;
+    justify-content: space-between;
+}
+
+button {
+    width: 150px;
+    height: 75px;
+    font-size: 25px;
+    background-color: bisque;
+}
+
+button:hover {
+    background-color: rgb(255, 239, 219);
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+/*---------------------------------------------------------*/
+
+#scoreDisplay {
+    width: 500px;
+    padding: 10px;
+    display: flex;
+    border: 2px solid;
+    border-color: black;
+    align-items: center;
+    flex-direction: column;
+    background-color: bisque;
+}
+
+
+
