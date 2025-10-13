@@ -112,7 +112,8 @@ function anounceWinner() {
         scoreDisplay.appendChild(divWinnerAnnouncement);
         let buttonRestart = document.createElement('button');
         buttonRestart.setAttribute('type', 'button');
-        buttonRestart.textContent = 'Restart game';
+        buttonRestart.style.backgroundColor = 'white';
+        buttonRestart.textContent = 'Play again';
         scoreDisplay.appendChild(buttonRestart);
         buttonRestart.addEventListener('click', function () {
             location.reload();
@@ -126,7 +127,8 @@ function anounceWinner() {
         scoreDisplay.appendChild(divWinnerAnnouncement);
         let buttonRestart = document.createElement('button');
         buttonRestart.setAttribute('type', 'button');
-        buttonRestart.textContent = 'Restart game';
+        buttonRestart.style.backgroundColor = 'white';
+        buttonRestart.textContent = 'Play again';
         scoreDisplay.appendChild(buttonRestart);
         buttonRestart.addEventListener('click', function () {
             location.reload();
@@ -135,11 +137,12 @@ function anounceWinner() {
         let divWinnerAnnouncement = document.createElement('div');
         divWinnerAnnouncement.style.marginBottom = '10px';
         divWinnerAnnouncement.style.fontSize = '20px';
-        divWinnerAnnouncement.textContent = `It'a a draw, your socre: ${humanScore} computer score: ${computerScore}`
+        divWinnerAnnouncement.textContent = `It's a draw, your score: ${humanScore} computer score: ${computerScore}`
         scoreDisplay.appendChild(divWinnerAnnouncement);
         let buttonRestart = document.createElement('button');
         buttonRestart.setAttribute('type', 'button');
-        buttonRestart.textContent = 'Restart game';
+        buttonRestart.style.backgroundColor = 'white';
+        buttonRestart.textContent = 'Play again';
         scoreDisplay.appendChild(buttonRestart);
         buttonRestart.addEventListener('click', function () {
             location.reload();
